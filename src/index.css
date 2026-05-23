@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+}
+
+.main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(54, 6, 16, 0.749);
+}
+
+.pricecard{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 250px;
+    height: 350px;
+    background-color: rgb(61, 84, 84);
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+
+.pricecard img{
+    width: 250px;
+    height: 150px;
+    object-fit: cover;
+}
+
+.pricecard p{
+    text-align: center;
+}
+
+button{
+    padding: 10px 40px;
+    border: none;
+    background-color: black;
+    color: red;
+    border-radius: 80px;
+}
